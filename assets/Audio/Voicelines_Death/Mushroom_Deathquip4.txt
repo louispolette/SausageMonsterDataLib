@@ -1,1 +1,0 @@
-[["And before you ask...", 0], ["No, I don't have a mint", 1.5]]

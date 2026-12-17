@@ -1,1 +1,0 @@
-[["Finally got that ringing to stop!", 0], ["Sorry for the inconvenience", 2.5]]
